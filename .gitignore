@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build environment
+.venv/
+
+# Build output (the exe and the zip are made by build.bat)
+build/
+dist/

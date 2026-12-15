@@ -1,0 +1,5 @@
+# Versions that worked on Python 3.14.2 (Windows 11, 64-bit), 12 Dec 2026.
+# matplotlib 3.11.2 is the first line with ready-made Python 3.14 builds (cp314).
+yfinance==1.8.0
+matplotlib==3.11.2
+pyinstaller==6.22.3
